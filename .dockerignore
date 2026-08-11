@@ -1,0 +1,4 @@
+data/
+frontend/
+*.pyc
+__pycache__/

@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+.inp {
+  border: 1px solid #e2e8f0; border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem; font-size: 0.875rem; color: #1e293b;
+  background: white; outline: none;
+}
+.inp:focus { border-color: #6366f1; box-shadow: 0 0 0 3px rgba(99,102,241,.15); }
+.inp::placeholder { color: #94a3b8; }
+
+.btn-primary {
+  background: #4f46e5; color: white; border-radius: 0.5rem;
+  padding: 0.55rem 1rem; font-size: 0.875rem; font-weight: 500;
+  transition: background .15s;
+}
+.btn-primary:hover { background: #4338ca; }
